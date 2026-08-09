@@ -1,0 +1,6 @@
+{
+  "name": "Stamp Analyzer & Collection Valuer",
+  "description": "An interactive philatelic catalog, valuation guide, and collection analyzer for Soviet, Scandinavian, and Eastern Bloc stamps.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
